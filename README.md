@@ -39,6 +39,10 @@ PHP developer with 15+ years of experience building scalable backend systems. La
 
 <table>
   <tr>
+    <td width="60" align="center"><a href="https://github.com/danmartuszewski/tabnax"><img src="assets/tabnax-logo.png" width="40" alt="Tabnax"/></a></td>
+    <td><a href="https://github.com/danmartuszewski/tabnax"><b>Tabnax</b></a><br/>Native macOS switcher for windows, browser tabs and apps - stable letters, one keystroke away</td>
+  </tr>
+  <tr>
     <td width="60" align="center"><a href="https://tunedocs.com"><img src="assets/tunedocs-logo.png" width="40" alt="TuneDocs"/></a></td>
     <td><a href="https://tunedocs.com"><b>TuneDocs</b></a><br/>Podcast-style audio overviews generated from documentation</td>
   </tr>
