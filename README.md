@@ -63,11 +63,12 @@ Tools I built because I wanted them. Several extend Claude Code: a skill, a live
 
 ## What they look like
 
-<a href="https://github.com/danmartuszewski/agents-hq"><img src="assets/agents-hq-screenshot.png" width="410" alt="Agents HQ showing Claude Code agents grouped by project"></a>
-<a href="https://github.com/danmartuszewski/tabnax"><img src="assets/tabnax-screenshot.png" width="410" alt="Tabnax listing windows, each with its own letter"></a>
-
-**Agents HQ:** your agents, by project. [Watch the demo](https://github.com/danmartuszewski/agents-hq#readme)<br>
-**Tabnax:** press a letter, get the window. [Watch the demo](https://github.com/danmartuszewski/tabnax/blob/HEAD/website/assets/tabnax-demo.mp4)
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/danmartuszewski/agents-hq"><img src="assets/agents-hq-screenshot.png" width="100%" alt="Agents HQ showing Claude Code agents grouped by project"></a><br><b>Agents HQ:</b> your agents, by project<br><a href="https://github.com/danmartuszewski/agents-hq#readme">Watch the demo</a></td>
+    <td width="50%" valign="top"><a href="https://github.com/danmartuszewski/tabnax"><img src="assets/tabnax-screenshot.png" width="100%" alt="Tabnax listing windows, each with its own letter"></a><br><b>Tabnax:</b> press a letter, get the window<br><a href="https://github.com/danmartuszewski/tabnax/blob/HEAD/website/assets/tabnax-demo.mp4">Watch the demo</a></td>
+  </tr>
+</table>
 
 ## Products
 
